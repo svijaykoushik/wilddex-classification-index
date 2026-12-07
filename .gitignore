@@ -1,0 +1,11 @@
+# OS / editor noise — this repository ships data and documentation only.
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# Python bytecode (no code is shipped, but keep checkouts clean)
+__pycache__/
+*.pyc
